@@ -1,0 +1,96 @@
+
+ADEYEMI AYOBAMI HAPPINESS
+
+Matric Number: 240502130
+
+Course Title: CSC-309
+
+Assignment 2
+
+ACTIVITY 1: Linked Lists and Data Structures
+
+1. Insertion at the Head of a Singly Linked List (Diagram Trace) 
+
+The process of inserting a new node (value = 5) at the head of the list $10 \rightarrow 20 \rightarrow 30$ involves two pointer updates.
+
+StepActionResulting PointersInitial State$HEAD$ points to 10.$HEAD \rightarrow 10 \rightarrow 20 \rightarrow 30 \rightarrow NULL$Create New NodeNew node value is 5.$New\ Node \rightarrow 5 \rightarrow NULL$Step 1Point the new node's next to the current HEAD (10).$5 \rightarrow 10 \rightarrow 20 \rightarrow 30 \rightarrow NULL$Step 2Move the HEAD pointer to the new node (5).$HEAD \rightarrow 5 \rightarrow 10 \rightarrow 20 \rightarrow 30 \rightarrow NULL$2. Differences: Arrays vs. Linked Lists
+
+FeatureArraysLinked ListsMemory AllocationStored in contiguous memory block.Stored in scattered memory; nodes linked by pointers.SizeFixed (Static) size.Dynamic size (grows/shrinks easily).AccessFast Random Access ($O(1)$) using index $A[i]$.Sequential Access only (must traverse from head).Insertion/DeletionCostly ($O(n)$) due to element shifting.Efficient ($O(1)$ or $O(n)$) via pointer updates.3. Time Complexity of Linked List Insertion
+
+LocationTime ComplexityAt the Beginning (Head)$O(1)$ (Constant time)At the End (Tail)$O(n)$ (Linear time) - Unless a tail pointer is used, then $O(1)$.At a Specific Position$O(n)$ (Linear time) - Requires traversal to the position.ACTIVITY 2: Types and Dynamic Structures
+
+1. Primitive Types vs. Abstract Data Types (ADTs)
+
+Primitive Types: Built-in basic values (e.g., int, float, char). Defined by their memory representation.
+
+Abstract Data Types (ADTs): User-defined structures (e.g., Stack, Queue, LinkedList). Defined by the operations they perform, not their underlying implementation.
+
+2. Why Arrays are Static and Linked Lists Dynamic
+
+Arrays (Static): Require a fixed, contiguous block of memory reserved at creation.
+
+Linked Lists (Dynamic): Nodes are allocated independently when needed and linked using pointers, allowing the structure to grow and shrink flexibly.
+
+3. When to Use a Linked List 
+
+Choose a Linked List when:
+
+You anticipate frequent insertions or deletions.
+
+The final size is unknown or highly variable.
+
+You need flexible memory usage.
+
+4. Real-World Examples
+
+ADTPrincipleReal-World ApplicationStack (LIFO)Last-In, First-OutUndo/Redo features, Browser Back Button, Function Call Stack.Queue (FIFO)First-In, First-OutPrint Job Queues, Customer Service Call Queues, OS Task Scheduling.Linked ListSequential NavigationMusic/Video Playlists, Photo Slideshows.PART 2: Algorithms and Dynamic Structures
+
+1. Program: Sum of First 10 Natural Numbers
+
+The sum is calculated as $1 + 2 + \dots + 10$.
+
+$$\sum_{i=1}^{10} i = 55$$
+
+Answer: 55
+
+2. Fibonacci Series (First 8 Values) Using Dynamic Array
+
+Sequence: 0, 1, 1, 2, 3, 5, 8, 13
+
+Pseudocode Logic: Starts with $a=0, b=1$, then iterates 6 times, calculating the next term $c=a+b$.
+
+Output: 0, 1, 1, 2, 3, 5, 8, 13
+
+3. Insert 10, 20, 30, 40, 50 into Dynamic Array (Capacity = 2, Doubling)
+
+StepArray BeforeCapacityActionArray After1[ ]2Insert 10[10]2[10]2Insert 20[10, 20]3[10, 20]2Full $\rightarrow$ Resize to 4 $\rightarrow$ Insert 30[10, 20, 30]4[10, 20, 30]4Insert 40[10, 20, 30, 40]5[10, 20, 30, 40]4Full $\rightarrow$ Resize to 8 $\rightarrow$ Insert 50[10, 20, 30, 40, 50]
+
+Final Array: [10, 20, 30, 40, 50]
+
+4. Linear Search 
+
+Array: [2, 5, 7, 10, 4, 20]
+
+Target: 10
+
+The target is found after 4 checks (index 3).
+
+Answer: Found at index 3.
+
+5. Binary Search 
+
+Sorted Array: [1, 3, 5, 7, 9, 11, 13]
+
+Target: 9
+
+Found on the third check (index 4).
+
+Answer: Found at index 4.
+
+6. Time & Space Complexity
+
+AlgorithmTime Complexity (Worst/Average)Space ComplexityLinear Search$O(n)$$O(1)$Binary Search$O(\log n)$$O(1)$ (Iterative)7. Differences: Stack vs. Queue
+
+FeatureStack (LIFO)Queue (FIFO)OrderLast-In, First-OutFirst-In, First-OutInsertion/RemovalAt the Top (Push/Pop)Insert at Rear, Remove at Front (Enqueue/Dequeue)8. Time Complexity of Stack & Queue Operations
+
+Data StructureOperationsTime ComplexityStackAll core operations$O(1)$QueueAll core operations$O(1)$You can copy the text above and paste it into any word processing software (like Word or Google Docs) to save it as a PDF or Word document.
